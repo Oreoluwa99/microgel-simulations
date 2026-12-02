@@ -1,0 +1,5 @@
+classes/
+*.class
+.DS_Store
+hs_err_pid*.log
+output/

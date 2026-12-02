@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the article and the software."
+title: "Microgel Simulations: Monte Carlo simulations of compressible microgels"
+type: software
+version: "1.0.0"
+date-released: "2026-12-02"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/Oreoluwa99/microgel-simulations"
+abstract: >-
+  Monte Carlo simulation code that predicts how compressible microgels change
+  size, shape, and arrangement under crowding and confinement, including
+  free-energy calculations for fluid and crystalline phases.
+keywords:
+  - microgels
+  - soft matter
+  - Monte Carlo simulation
+  - Flory-Rehner theory
+  - Hertz potential
+  - free energy
+  - confinement
+  - materials by design
+authors:
+  - family-names: Alade
+    given-names: Oreoluwa Ebenezer
+    affiliation: North Dakota State University
+  - family-names: Denton
+    given-names: Alan R.
+    affiliation: North Dakota State University
+  - family-names: Urich
+    given-names: Matthew
+preferred-citation:
+  type: article
+  title: "Modeling crystallization in concentrated suspensions of compressible microgels"
+  authors:
+    - family-names: Alade
+      given-names: Oreoluwa Ebenezer
+    - family-names: Denton
+      given-names: Alan R.
+  journal: "Soft Matter"
+  volume: 22
+  start: 5463
+  end: 5479
+  year: 2026
+  doi: "10.1039/d6sm00086j"
