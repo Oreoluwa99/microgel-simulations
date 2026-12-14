@@ -4,8 +4,7 @@
   "description": "<p>Monte Carlo simulation code that predicts how compressible microgels change size, shape, and arrangement when crowded together or confined between walls. The code models elastic (Hertz) interactions, Flory-Rehner swelling, faceting, and interpenetration, and computes structure, pressure, and free energies of fluid and crystalline phases.</p><p>This code underlies O. E. Alade and A. R. Denton, \"Modeling crystallization in concentrated suspensions of compressible microgels,\" Soft Matter 22, 5463-5479 (2026), doi:10.1039/d6sm00086j, and its extension to confined microgels.</p>",
   "creators": [
     {"name": "Alade, Oreoluwa Ebenezer", "affiliation": "North Dakota State University"},
-    {"name": "Denton, Alan R.", "affiliation": "North Dakota State University"},
-    {"name": "Urich, Matthew"}
+    {"name": "Denton, Alan R.", "affiliation": "North Dakota State University"}
   ],
   "license": "GPL-3.0-or-later",
   "keywords": ["microgels", "soft matter", "Monte Carlo simulation", "Flory-Rehner theory", "Hertz potential", "free energy", "confinement", "materials by design"],
